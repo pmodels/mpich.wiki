@@ -186,12 +186,10 @@ There are two things you can to do make sure things don't end up looking bad aga
 
 Pre commit hooks are scripts that get run whenever you create a commit. This hook will make sure you don't add bad formatting or whitespace and if you do, it will tell you about it so you can fix it. It will _not_ fix it for you.
 
-https://gist.github.com/wesbland/3546c4483ceffe129a6e7fc4105fbf75#file-pre-commit
+Use the hook in the MPICH tree: https://github.com/pmodels/mpich/blob/master/maint/hooks/pre-commit
 
 Save the file into your MPICH source directory under `.git/hooks/pre-commit`. From now on, whenever you create a commit, it will be run. If, for some reason, you _really_ need to ignore it, you can do so by adding `-n` to your `git commit` command.
 
 ### Add a hook to your Jenkins/GitHub CI testing
 
 If you're running a Jenkins server, this is the hook you'll need to make check for bad formatting. I'll assume you know how to do that:
-
-https://gist.github.com/wesbland/3546c4483ceffe129a6e7fc4105fbf75#file-github_hook
