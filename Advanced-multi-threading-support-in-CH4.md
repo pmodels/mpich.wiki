@@ -1,6 +1,6 @@
-MPICH 3.3rc1 (released on 11/9/2018) introduced several improvements to MPI_THREAD_MULTIPLE. As of 3.3rc1, this feature is not enabled by default, therefore a special build configuration is needed.
+MPICH 3.3rc1 (released on 11/9/2018) introduced several improvements to `MPI_THREAD_MULTIPLE`. As of 3.3rc1, this feature is not enabled by default, therefore a special build configuration is needed.
 
-Note that this feature is still in development and some code that runs with CH3 or regular CH4 may not run correctly with this configuration.
+Note that this feature is still in active development and some code that runs with CH3 or regular CH4 may not run correctly with this configuration.
 
 # Prerequisites
 
