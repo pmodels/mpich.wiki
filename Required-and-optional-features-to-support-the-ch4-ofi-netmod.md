@@ -1,7 +1,7 @@
 ## required capabilities
 * FI_EP_RDM
 * FI_THREAD_DOMAIN
-  - MPICH serializes all calls to libfabric. Stronger thread guarantees will work, but may cause performance loss.
+  - MPICH serializes all access libfabric. Stronger thread guarantees will work, but may cause performance loss.
 * FI_MSG
 * FI_MULTIRECV
 * FI_READ (for large message rndv)
