@@ -6,7 +6,7 @@
 * FI_MULTIRECV
 * FI_READ (for large message rndv)
   - planned to make optional
-* FI_ASYNC_IOV >= 3
+* iov_limit >= 3
 
 ## optional capabilities
 * for tagged send/recv
