@@ -6,6 +6,8 @@
 * FI_MULTIRECV
 * FI_READ (for large message rndv)
   - planned to make optional
+* FI_TAGGED (for dynamic process support)
+  - planned to make optional
 * iov_limit >= 3
 
 ## optional capabilities
