@@ -61,7 +61,7 @@ _Lead: Chongxiao Cao (Shawn), Intel ; Due: ??_
 
 This feature would add utility functions that copy GPU data into temporary buffers for cases where the network does not support GPU Direct RDMA like features.
 
-There is no PR for this feature yet.
+Status is tracked in [PR 4455](https://github.com/pmodels/mpich/pull/4455)
 
 ### GPU internode fallback for OFI (depends on "GPU internode utility functions")
 
