@@ -43,7 +43,7 @@ ___
 
 ## GPU IPC support (depends on "Yaksa" and "MPL wrappers for GPU IPC")
 
-_Lead: Giuseppe Congiu ; Due: ??_
+_Lead: Giuseppe Congiu ; Due: 5/8/2020_
 
 This feature would add the IPC handle exchange between different processes on shared memory.  It would include the passing the IPC handle between the sender and receiver processes and performing data copy using yaksa.
 
