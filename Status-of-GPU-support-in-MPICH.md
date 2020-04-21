@@ -31,16 +31,6 @@ Support for NVIDIA GPUs is being tracked in [PR 4269](https://github.com/pmodels
 
 ___
 
-## Generic pipelining infrastructure (no dependencies)
-
-_Lead: Yanfei Guo ; Due: 5/15/2020_
-
-This feature deals with extending the MPICH iQueue infrastructure to be used for more than P2P communication.  Primarily, it would entail GPU registration for the iQueue buffers, so it can be used for GPU communication pipelining, but the infrastructure would be generic enough to be used by the shared memory collectives framework too.
-
-No PR is created yet
-
-___
-
 ## GPU IPC support (depends on "Yaksa" and "MPL wrappers for GPU IPC")
 
 _Lead: Giuseppe Congiu ; Due: 5/8/2020_
@@ -48,6 +38,16 @@ _Lead: Giuseppe Congiu ; Due: 5/8/2020_
 This feature would add the IPC handle exchange between different processes on shared memory.  It would include the passing the IPC handle between the sender and receiver processes and performing data copy using yaksa.
 
 Status is tracked in [PR 4303](https://github.com/pmodels/mpich/pull/4303)
+
+___
+
+## Generic pipelining infrastructure (no dependencies)
+
+_Lead: Yanfei Guo ; Due: 5/15/2020_
+
+This feature deals with extending the MPICH iQueue infrastructure to be used for more than P2P communication.  Primarily, it would entail GPU registration for the iQueue buffers, so it can be used for GPU communication pipelining, but the infrastructure would be generic enough to be used by the shared memory collectives framework too.
+
+No PR is created yet
 
 ___
 
