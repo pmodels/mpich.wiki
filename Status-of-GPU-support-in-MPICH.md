@@ -4,9 +4,7 @@ GPU support in MPICH is under active development.  In the current `mpich/master`
 
 ## Yaksa (no dependencies)
 
-_Lead: Pavan Balaji_
-
-_Due: 4/30/2020_
+_Lead: Pavan Balaji ; Due: 4/30/2020_
 
 Yaksa handles intra-process data transfers for GPU-to-CPU, CPU-to-GPU and GPU-to-GPU (including peer-to-peer) data transfer.  Yaksa master currently supports NVIDIA CUDA, which will be released in [yaksa-1.0b1](https://github.com/pmodels/yaksa/milestone/1) (due 4/30/2020).
 
@@ -21,9 +19,7 @@ ___
 
 ## MPL wrappers for GPU IPC (no dependencies)
 
-_Lead: Yanfei Guo_
-
-_Due: 4/30/2020_
+_Lead: Yanfei Guo ; Due: 4/30/2020_
 
 GPU IPC wrappers are being implemented in the MPL layer and would add functionality for opening, closing and mapping IPC handles into a process address space.
 
@@ -37,9 +33,7 @@ ___
 
 ## Generic pipelining infrastructure (no dependencies)
 
-_Lead: Yanfei Guo_
-
-_Due: 5/15/2020_
+_Lead: Yanfei Guo ; Due: 5/15/2020_
 
 This feature deals with extending the MPICH iQueue infrastructure to be used for more than P2P communication.  Primarily, it would entail GPU registration for the iQueue buffers, so it can be used for GPU communication pipelining, but the infrastructure would be generic enough to be used by the shared memory collectives framework too.
 
@@ -49,9 +43,7 @@ ___
 
 ## GPU IPC support (depends on "Yaksa" and "MPL wrappers for GPU IPC")
 
-_Lead: Giuseppe Congiu_
-
-_Due: ??_
+_Lead: Giuseppe Congiu ; Due: ??_
 
 This feature would add the IPC handle exchange between different processes on shared memory.  It would include the passing the IPC handle between the sender and receiver processes and performing data copy using yaksa.
 
@@ -65,9 +57,7 @@ This feature has three subfeatures:
 
 ### GPU internode utility functions (depends on "Yaksa and "Generic pipelining infrastructure")
 
-_Lead: Chongxiao Cao (Shawn), Intel_
-
-_Due: ??_
+_Lead: Chongxiao Cao (Shawn), Intel ; Due: ??_
 
 This feature would add utility functions that copy GPU data into temporary buffers for cases where the network does not support GPU Direct RDMA like features.
 
@@ -75,9 +65,7 @@ There is no PR for this feature yet.
 
 ### GPU internode fallback for OFI (depends on "GPU internode utility functions")
 
-_Lead: Chongxiao Cao (Shawn), Intel_
-
-_Due: ??_
+_Lead: Chongxiao Cao (Shawn), Intel ; Due: ??_
 
 This feature would enable internode fallback within the OFI netmod
 
@@ -85,9 +73,7 @@ There is no PR for this feature yet.
 
 ### GPU internode fallback for Active Messages (depends on "GPU internode utility functions")
 
-_Lead: Giuseppe Congiu_
-
-_Due: ??_
+_Lead: Giuseppe Congiu ; Due: ??_
 
 This feature would enable internode fallback within the active message layer for CH4.
 
