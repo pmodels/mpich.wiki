@@ -23,7 +23,7 @@ _Lead: Yanfei Guo ; Due: 4/30/2020_
 
 GPU IPC wrappers are being implemented in the MPL layer and would add functionality for opening, closing and mapping IPC handles into a process address space.
 
-Support for NVIDIA GPUs is being tracked in pmodels/mpich#4269
+Support for NVIDIA GPUs is being tracked in [PR 4269](https://github.com/pmodels/mpich/pull/4269)
 
 **Remaining pieces** (due: ??)
 * Support for AMD GPUs
@@ -47,7 +47,7 @@ _Lead: Giuseppe Congiu ; Due: ??_
 
 This feature would add the IPC handle exchange between different processes on shared memory.  It would include the passing the IPC handle between the sender and receiver processes and performing data copy using yaksa.
 
-Status is tracked in pmodels/mpich#4303
+Status is tracked in [PR 4303](https://github.com/pmodels/mpich/pull/4303)
 
 ___
 
