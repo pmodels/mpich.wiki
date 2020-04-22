@@ -25,7 +25,7 @@ GPU IPC wrappers are being implemented in the MPL layer and would add functional
 
 Support for NVIDIA GPUs is being tracked in [PR 4269](https://github.com/pmodels/mpich/pull/4269)
 
-**Remaining pieces** (due: ??)
+**Remaining pieces** (due: TBD)
 * Support for AMD GPUs
 * Support for Intel GPUs
 
@@ -57,7 +57,7 @@ This feature has three subfeatures:
 
 ### GPU internode utility functions (depends on "Yaksa and "Generic pipelining infrastructure")
 
-_Lead: Chongxiao Cao (Shawn), Intel ; Due: ??_
+_Lead: Chongxiao Cao (Shawn), Intel ; Due: TBD_
 
 This feature would add utility functions that copy GPU data into temporary buffers for cases where the network does not support GPU Direct RDMA like features.
 
@@ -65,7 +65,7 @@ Status is tracked in [PR 4455](https://github.com/pmodels/mpich/pull/4455)
 
 ### GPU internode fallback for OFI (depends on "GPU internode utility functions")
 
-_Lead: Chongxiao Cao (Shawn), Intel ; Due: ??_
+_Lead: Chongxiao Cao (Shawn), Intel ; Due: TBD_
 
 This feature would enable internode fallback within the OFI netmod
 
@@ -73,7 +73,7 @@ Status is tracked in [PR 4303](https://github.com/pmodels/mpich/pull/4303)
 
 ### GPU internode fallback for Active Messages (depends on "GPU internode utility functions")
 
-_Lead: Giuseppe Congiu ; Due: ??_
+_Lead: Giuseppe Congiu ; Due: TBD_
 
 This feature would enable internode fallback within the active message layer for CH4.
 
