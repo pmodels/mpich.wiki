@@ -10,12 +10,12 @@ Yaksa handles intra-process data transfers for GPU-to-CPU, CPU-to-GPU and GPU-to
 
 **Remaining pieces**
 
-_[yaksa-1.0b2](https://github.com/pmodels/yaksa/milestone/2) (due 5/31/2020))_
+_[yaksa-1.0b2](https://github.com/pmodels/yaksa/milestone/2) (due 5/31/2020)_
 
 * Support for Intel GPUs
 * Support for AMD GPUs
 
-_yaksa-1.0rc1 (due: TBD)_
+_yaksa-1.0rc1 (due: 6/30/2020)_
 
 * Migrate to C++ code base for cleaner abstractions
 * Improvements to multithreading support
