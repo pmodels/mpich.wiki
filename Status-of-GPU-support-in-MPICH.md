@@ -42,7 +42,7 @@ _Lead: Giuseppe Congiu ; Due: 5/8/2020_
 
 This feature would add the IPC handle exchange between different processes on shared memory.  It would include the passing the IPC handle between the sender and receiver processes and performing data copy using yaksa.
 
-Status is tracked in [PR 4303](https://github.com/pmodels/mpich/pull/4303)
+Status is tracked in [PR 4451](https://github.com/pmodels/mpich/pull/4451)
 
 ___
 
