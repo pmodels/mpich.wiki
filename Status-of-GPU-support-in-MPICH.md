@@ -8,10 +8,15 @@ _Lead: Pavan Balaji ; Due: 4/30/2020_
 
 Yaksa handles intra-process data transfers for GPU-to-CPU, CPU-to-GPU and GPU-to-GPU (including peer-to-peer) data transfer.  Yaksa master currently supports NVIDIA CUDA, which will be released in [yaksa-1.0b1](https://github.com/pmodels/yaksa/milestone/1) (due 4/30/2020).
 
-**Remaining pieces**  (planned for [yaksa-1.0b2](https://github.com/pmodels/yaksa/milestone/2) (due 5/31/2020))
+**Remaining pieces**
+
+_[yaksa-1.0b2](https://github.com/pmodels/yaksa/milestone/2) (due 5/31/2020))_
 
 * Support for Intel GPUs
 * Support for AMD GPUs
+
+_yaksa-1.0rc1 (due: TBD)_
+
 * Migrate to C++ code base for cleaner abstractions
 * Improvements to multithreading support
 
