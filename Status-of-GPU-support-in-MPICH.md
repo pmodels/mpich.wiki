@@ -69,7 +69,7 @@ _Lead: Chongxiao Cao (Shawn), Intel ; Due: ??_
 
 This feature would enable internode fallback within the OFI netmod
 
-There is no PR for this feature yet.
+Status is tracked in [PR 4303](https://github.com/pmodels/mpich/pull/4303)
 
 ### GPU internode fallback for Active Messages (depends on "GPU internode utility functions")
 
