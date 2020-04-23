@@ -22,9 +22,9 @@ _yaksa-1.0rc1 (due: 6/30/2020)_
 
 ___
 
-## MPL GPU IPC wrappers for AMD and Intel GPUs (no dependencies)
+## MPL GPU IPC wrappers for Intel GPUs (no dependencies)
 
-_Lead: Yanfei Guo ; Due: TBD_
+_Lead: Sagar Thapaliya ; Due: TBD_
 
 GPU IPC wrappers are being implemented in the MPL layer and would add functionality for opening, closing and mapping IPC handles into a process address space.
 
