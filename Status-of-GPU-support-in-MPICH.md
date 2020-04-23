@@ -22,21 +22,17 @@ _yaksa-1.0rc1 (due: 6/30/2020)_
 
 ___
 
-## MPL wrappers for GPU IPC (no dependencies)
+## MPL GPU IPC wrappers for AMD and Intel GPUs (no dependencies)
 
-_Lead: Yanfei Guo ; Due: 4/30/2020_
+_Lead: Yanfei Guo ; Due: TBD_
 
 GPU IPC wrappers are being implemented in the MPL layer and would add functionality for opening, closing and mapping IPC handles into a process address space.
 
-Support for NVIDIA GPUs is being tracked in [PR 4269](https://github.com/pmodels/mpich/pull/4269)
-
-**Remaining pieces** (due: TBD)
-* Support for AMD GPUs
-* Support for Intel GPUs
+Support for NVIDIA GPUs has already been added.  Support for Intel and AMD GPUs is planned.
 
 ___
 
-## GPU IPC support (depends on "Yaksa" and "MPL wrappers for GPU IPC")
+## GPU IPC support (depends on "Yaksa")
 
 _Lead: Giuseppe Congiu ; Due: 5/8/2020_
 
