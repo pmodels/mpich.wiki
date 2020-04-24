@@ -74,11 +74,11 @@ Status is tracked in [PR 4303](https://github.com/pmodels/mpich/pull/4303)
 
 ### GPU internode fallback for Active Messages (depends on "GPU internode utility functions")
 
-_Lead: Giuseppe Congiu ; Due: TBD_
+_Lead: Giuseppe Congiu ; Due: 5/29/2020_
 
 This feature would enable internode fallback within the active message layer for CH4.
 
-There is no PR for this feature yet.
+Status is tracked in [4464](https://github.com/pmodels/mpich/pull/4464)
 
 ___
 
