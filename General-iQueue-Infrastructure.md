@@ -32,7 +32,7 @@ To summarize, the following is a table of use-cases of different visibility and 
 ```
 
 # Interfaces
-## Private queue
+## Private Queues
 ### `MPIDU_iqueue_private_queue_t` Class
 This is a unified class that manages both cells and queues for private visibility use-cases. 
 #### Functions
@@ -44,7 +44,7 @@ This is a unified class that manages both cells and queues for private visibilit
 * `MPIDU_iqueue_private_queue_read_head` access the cell that the queue head points at without dequeuing it.
 * `MPIDU_iqueue_private_queue_destroy` free all allocated cells and queue.
 
-## Shared queue
+## Shared Queues
 ### `MPIDU_iqueue_shared_cell_pool_t` Class
 This is a class that manages all the cells in the shared memory. Unlike the private queue that does dynamic allocation with user-provided allocation function, the shared cell pool does a static allocation with `MPIDU_Shm_alloc` for the size of `cell_size * max_num_cells`. Therefore, the creation of the shared cell pool is collective. It simply allocates all the cells in the shared memory. Note that the cell pool objects in processes are private, just the SHM slab for the cells and the internal cell headers (metadata for cell) are shared. Each pool object internally maintains a free list of cells that "belongs" to the current process. The assignment of these free cells to processes happens in the granularity of blocks.
 
