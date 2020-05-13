@@ -63,3 +63,5 @@ This is a class that maintains the basic info of a queue including the pointers 
 * `MPIDU_iqueue_shared_queue_read_head` access the cell at the queue head without dequeuing.
 
 # Implementation Details
+
+# Performance Details
