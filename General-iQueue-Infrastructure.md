@@ -10,6 +10,17 @@ A cell is an unstructured memory region for user data. The iQueue infrastructure
 
 A queue is a pointer to a series of cells. The iQueue infrastructure provides a queue data structure and a set of operations (enqueue, dequeue, etc). Similar to the cells, a queue can be shared if the queue object is created on a shared memory region. The queues can only be created on host memory.
 
+The general state graph of cells in operation is as follow.
+```
+--------------    alloc     ---------------  update cell & enqueue   ---------------
+| Free Cell  | -----------> | Cell in use | -----------------------> | Queued Cell |
+--------------              ---------------                          ---------------
+        ^                                                                    |
+        |           free                   ---------------         dequeue   |
+        ---------------------------------- | Cell in use | <------------------
+                                           ---------------
+```
+
 ## Object Visibility and Concurrency Support
 The object visibility of cells and queues refers to whether these objects can be accessed by multiple processes. Generally, if the memory that backs the object is a shared memory region, it is visible across the processes.
 
