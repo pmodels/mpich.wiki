@@ -75,4 +75,10 @@ This is a class that maintains the basic info of a queue including the pointers 
 
 # Implementation Details
 
-# Performance Details
+# About Performance
+## Memory Alignment
+The cell memory and the cell header memory are separate. Each of them has the own memory alignment.
+
+Pointers in queue objects are aligned at the cache line boundary to avoid false sharing.
+
+## Free Cell Allocation
