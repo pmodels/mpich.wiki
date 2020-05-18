@@ -52,7 +52,7 @@ This is a unified class that manages both cells and queues for private visibilit
 * `MPIDU_iqueue_private_queue_enqueue` enqueues a cell at the tail of the queue.
 * `MPIDU_iqueue_private_queue_dequeue` dequeues a cell from the head of the queue.
 * `MPIDU_iqueue_private_queue_free` frees a cell. This operation returns the cell to the free cells list. The memory space is not released, just the cell is marked as unused.
-* `MPIDU_iqueue_private_queue_read_head` access the cell that the queue head points at without dequeuing it.
+* `MPIDU_iqueue_private_queue_head` access the cell that the queue head points at without dequeuing it.
 * `MPIDU_iqueue_private_queue_destroy` free all allocated cells and queue.
 
 ## Shared Queues
@@ -71,7 +71,7 @@ This is a class that maintains the basic info of a queue including the pointers 
 * `MPIDU_iqueue_shared_queue_init` initialize a shared queue object.
 * `MPIDU_iqueue_shared_queue_enqueue` enqueues a cell at the tail of the queue.
 * `MPIDU_iqueue_shared_queue_dequeue` dequeues a cell from the head of the queue.
-* `MPIDU_iqueue_shared_queue_read_head` access the cell at the queue head without dequeuing.
+* `MPIDU_iqueue_shared_queue_head` access the cell at the queue head without dequeuing.
 
 # Implementation Details
 
