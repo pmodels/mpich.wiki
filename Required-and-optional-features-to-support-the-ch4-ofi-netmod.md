@@ -8,7 +8,7 @@
   - planned to make optional
 * FI_TAGGED (for dynamic process support)
   - planned to make optional
-* iov_limit >= 3
+* iov_limit >= 4
 
 ## optional capabilities
 * for tagged send/recv
