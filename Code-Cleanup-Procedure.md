@@ -30,7 +30,7 @@ git filter-branch -f --tree-filter "maint/code-cleanup.sh --all --recursive" -- 
 ```
 
 ```
-git rebase -i mpich/master
+git rebase -i mpich/main
 ```
 
 * Remove the dummy commit from before
@@ -41,7 +41,7 @@ git rebase -i mpich/master
 This procedure is going to happen in a two basic steps (with lots of smaller steps):
 
 1. Fix all of the whitespace in your existing branch
-2. Rebase your branch onto the latest `master` branch.
+2. Rebase your branch onto the latest `main` branch.
 
 ### Prerequisites
 
@@ -160,13 +160,13 @@ When you're done, your branch will be converted to have all of the formatting co
 
 Time to move to phase two...
 
-### Rebase your branch onto the latest `master` branch
+### Rebase your branch onto the latest `main` branch
 
-Now that the whitespace is cleaned up in your branch, the number of conflicts your branch will have when rebased back onto `master` will be much less. I say less and not none because you will still see two types of conflicts. 1) Normal conflicts for anything that has changed on `master` since the initial code cleanup patch, and 2) Whitespace conflicts with manual fixes done in the code cleanup patch. The code cleanup patch was more than just running the code cleanup script. It also contained some manual whitespace fixes that the code cleanup script missed and would only need to be done once. If you conflict with these changes (mostly inside macros, but also some other places), you may still have to fix those manually. Unfortunately there isn't a shortcut for that, but the number of places that comes up is much lower.
+Now that the whitespace is cleaned up in your branch, the number of conflicts your branch will have when rebased back onto `main` will be much less. I say less and not none because you will still see two types of conflicts. 1) Normal conflicts for anything that has changed on `main` since the initial code cleanup patch, and 2) Whitespace conflicts with manual fixes done in the code cleanup patch. The code cleanup patch was more than just running the code cleanup script. It also contained some manual whitespace fixes that the code cleanup script missed and would only need to be done once. If you conflict with these changes (mostly inside macros, but also some other places), you may still have to fix those manually. Unfortunately there isn't a shortcut for that, but the number of places that comes up is much lower.
 
-1. Interactive rebase onto master and drop the dummy patch
+1. Interactive rebase onto main and drop the dummy patch
 
-`git rebase -i mpich/master`
+`git rebase -i mpich/main`
 
 For this command, I assume that your local name for `https://github.com/pmodels/mpich.git` is `mpich`. If that's not what you call it, change `mpich` to your name (for me, it's actually `argonne`). When you do this, you'll want to drop the dummy patch we created earlier. To do that, just delete that line from the editor that pops up when you run the command so your editor should only show patches that were originally in your branch.
 
@@ -186,7 +186,7 @@ There are two things you can to do make sure things don't end up looking bad aga
 
 Pre commit hooks are scripts that get run whenever you create a commit. This hook will make sure you don't add bad formatting or whitespace and if you do, it will tell you about it so you can fix it. It will _not_ fix it for you.
 
-Use the hook in the MPICH tree: https://github.com/pmodels/mpich/blob/master/maint/hooks/pre-commit
+Use the hook in the MPICH tree: https://github.com/pmodels/mpich/blob/main/maint/hooks/pre-commit
 
 Save the file into your MPICH source directory under `.git/hooks/pre-commit`. From now on, whenever you create a commit, it will be run. If, for some reason, you _really_ need to ignore it, you can do so by adding `-n` to your `git commit` command.
 
