@@ -1,4 +1,4 @@
-GPU support in MPICH is under active development.  In the current `mpich/master`, we have support for NVIDIA CUDA and AMD HSA GPUs through UCX.  The following features are on our roadmap:
+GPU support in MPICH is under active development.  In the current `mpich/main`, we have support for NVIDIA CUDA and AMD HSA GPUs through UCX.  The following features are on our roadmap:
 
 ***
 
@@ -6,7 +6,7 @@ GPU support in MPICH is under active development.  In the current `mpich/master`
 
 _Lead: Pavan Balaji ; Due: 4/30/2020_
 
-Yaksa handles intra-process data transfers for GPU-to-CPU, CPU-to-GPU and GPU-to-GPU (including peer-to-peer) data transfer.  Yaksa master currently supports NVIDIA CUDA, which will be released in [yaksa-1.0b1](https://github.com/pmodels/yaksa/milestone/1) (due 4/30/2020).
+Yaksa handles intra-process data transfers for GPU-to-CPU, CPU-to-GPU and GPU-to-GPU (including peer-to-peer) data transfer.  Yaksa currently supports NVIDIA CUDA, which will be released in [yaksa-1.0b1](https://github.com/pmodels/yaksa/milestone/1) (due 4/30/2020).
 
 **Remaining pieces**
 
