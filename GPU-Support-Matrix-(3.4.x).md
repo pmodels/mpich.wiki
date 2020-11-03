@@ -4,7 +4,7 @@ This page describes which types of MPI communication are supported with device m
 - *️⃣ supported, may incur extra copies
 - ❌ not supported, may crash
 
-|CUDA|`--with-device=ch4:ofi`|`--with-device=ch4:ucx`| `--enable-ch4-am-only`|
+|NVIDIA|`--with-device=ch4:ofi`|`--with-device=ch4:ucx`| `--enable-ch4-am-only`|
 | --- | :-: | :-: | :-: |
 | pt2pt | ❌ | ✅ | *️⃣ |
 | collectives (movement) | ❌ | ✅  | *️⃣ |
