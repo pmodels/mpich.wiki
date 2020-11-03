@@ -9,16 +9,16 @@ This page describes which types of MPI communication are supported with device m
 | pt2pt | ❌ | ✅ | *️⃣ |
 | collectives (movement) | ❌ | ✅  | *️⃣ |
 | collectives (ops) | *️⃣ | *️⃣ | *️⃣ |
-| one-sided (movement) | ❌ | ❌ | *️⃣ |
-| one-sided (ops) | ❌ | ❌ | *️⃣ |
+| one-sided (movement) | *️⃣  | *️⃣  | *️⃣ |
+| one-sided (ops) | *️⃣  | *️⃣  | *️⃣ |
 
 |Intel|`--with-device=ch4:ofi`|`--with-device=ch4:ucx`| `--enable-ch4-am-only`|
 | --- | :-: | :-: | :-: |
 | pt2pt | ❌ | ❌ | *️⃣ |
 | collectives (movement) | ❌ | ❌ | *️⃣ |
 | collectives (ops) | *️⃣ | *️⃣ | *️⃣ |
-| one-sided (movement) | ❌ | ❌ | *️⃣ |
-| one-sided (ops) | ❌ | ❌ | *️⃣ |
+| one-sided (movement) | *️⃣  | *️⃣  | *️⃣ |
+| one-sided (ops) | *️⃣ | *️⃣  | *️⃣ |
 
 |AMD|`--with-device=ch4:ofi`|`--with-device=ch4:ucx`| `--enable-ch4-am-only`|
 | --- | :-: | :-: | :-: |
