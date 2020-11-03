@@ -24,6 +24,6 @@ This page describes which types of MPI communication are supported with device m
 | --- | :-: | :-: | :-: |
 | pt2pt | ❌ | ✅ | ❌ |
 | collectives (movement) | ❌ | ✅  | ❌ |
-| collectives (ops) | *️⃣ | *️⃣ | *️⃣ |
+| collectives (ops) | ❌ | ❌ | ❌ |
 | one-sided (movement) | ❌ | ❌ | ❌ |
 | one-sided (ops) | ❌ | ❌ | ❌ |
