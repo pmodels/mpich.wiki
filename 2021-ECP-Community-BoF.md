@@ -10,7 +10,7 @@ This BoF session will provide a forum for users of MPICH as well as developers d
 
 #### Speakers: 
 
-Yanfei Guo (ANL)
-Ken Raffenetti (ANL)
-Hui Zhou (ANL)
-More to come...
+* Yanfei Guo (ANL)
+* Ken Raffenetti (ANL)
+* Hui Zhou (ANL)
+* More to come...
