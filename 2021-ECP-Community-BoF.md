@@ -13,4 +13,7 @@ This BoF session will provide a forum for users of MPICH as well as developers d
 * Yanfei Guo (ANL)
 * Ken Raffenetti (ANL)
 * Hui Zhou (ANL)
+* Dhabaleswar K. (DK) Panda (MVAPICH)
+* Anna Daly (Microsoft)
+* TBD (Intel)
 * More to come...
