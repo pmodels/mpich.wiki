@@ -8,7 +8,7 @@ Click [here](https://exascaleproject.zoomgov.com/meeting/register/vJItduqrpjMsGG
 
 This BoF session will provide a forum for users of MPICH as well as developers discuss experiences and issues in using and porting MPICH. The BoF will provide information on MPICH’s status of MPI-4 and GPU support. Future plans for MPICH will also be discussed. MPICH developers will also be present for an open forum discussion.
 
-#### Speakers: 
+#### Speakers (subject to change): 
 
 * Yanfei Guo (ANL)
 * Ken Raffenetti (ANL)
