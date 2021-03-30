@@ -11,7 +11,6 @@ This BoF session will provide a forum for users of MPICH as well as developers d
 #### Speakers (subject to change): 
 
 * Yanfei Guo (ANL)
-* Ken Raffenetti (ANL)
 * Hui Zhou (ANL)
 * TBD (Intel)
 * Dhabaleswar K. (DK) Panda (MVAPICH)
