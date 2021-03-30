@@ -12,5 +12,5 @@ This BoF session will provide a forum for users of MPICH as well as developers d
 
 * Yanfei Guo (ANL)
 * Hui Zhou (ANL)
-* TBD (Nusrat Islam)
+* Nusrat Islam (Intel)
 * Dhabaleswar K. (DK) Panda (MVAPICH)
