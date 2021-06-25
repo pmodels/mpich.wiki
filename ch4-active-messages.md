@@ -1,6 +1,6 @@
 ### ch4 active message APIs as of MPICH 3.4.2
 ```
-/****************** SENDER APIs ******************/
+/****************** Data Movement APIs ******************/
 
 /* blocking header send */
 int MPIDI_[NM|SHM]_am_send_hdr(int rank, MPIR_Comm * comm, int handler_id,
@@ -46,7 +46,7 @@ bool MPIDI_[NM|SHM]_am_check_eager(MPI_Aint am_hdr_sz, MPI_Aint data_sz,
                                    const void *data, MPI_Aint count,
                                    MPI_Datatype datatype, MPIR_Request * sreq)
 
-/****************** CALLBACK APIs ******************/
+/****************** Callback APIs ******************/
 
 /* target-side message callback */
 int target_msg_cb(int handler_id, void *am_hdr, void *data, MPI_Aint in_data_sz,
