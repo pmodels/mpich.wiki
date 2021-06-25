@@ -1,6 +1,6 @@
 ### ch4 active message APIs as of MPICH 3.4.2
 ```
-/****************** Data Movement APIs ******************/
+/****************** Header and Data Movement APIs ******************/
 
 /* blocking header send */
 int MPIDI_[NM|SHM]_am_send_hdr(int rank, MPIR_Comm * comm, int handler_id,
