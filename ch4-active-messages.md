@@ -33,10 +33,10 @@ int MPIDI_[NM|SHM]_am_recv(MPIR_Request * rreq)
 /* largest header (in bytes) supported by the nm/shm */
 MPI_Aint MPIDI_[NM|SHM]_am_hdr_max_sz(void)
 
-/* eager size supported by transport (unused?) */
+/* eager size supported by transport (only used internally by nm/shm) */
 MPI_Aint MPIDI_[NM|SHM]_am_eager_limit(void)
 
-/* eager buffer size supported by transport? (assert smaller than AM pack buffer size in init) */
+/* eager buffer size supported by transport, used to assert pipeline protocol will work(?) */
 MPI_Aint MPIDI_[NM|SHM]_am_eager_buf_limit(void)
 
 /* return true/false if pt2pt message can be sent eagerly */
