@@ -1,6 +1,6 @@
 ### MPICH: A High Performance Open-Source MPI Implementation
 
-#### Time: Wednesday, 17 November 20215:15pm - 6:45pm CST
+#### Time: Wednesday, 17 November 5:15pm - 6:45pm CST
 
 #### Location: Virtual
 
