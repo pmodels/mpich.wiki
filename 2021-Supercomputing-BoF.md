@@ -16,6 +16,7 @@ MPICH is a widely used, open­ source implementation of the MPI message passing 
 * TBD (Intel)
 * TBD (MVAPICH2)
 * TBD (HPE)
+* TBD (ParaStation MPI)
 
 #### Presentations
 * Slides from presentations will be shared after the event
