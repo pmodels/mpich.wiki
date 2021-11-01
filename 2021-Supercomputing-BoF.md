@@ -17,7 +17,7 @@ MPICH is a widely used, open­ source implementation of the MPI message passing 
 * TBD (MVAPICH2)
 * TBD (HPE)
 * TBD (ParTec)
-* TBD (Cornelis Networks)
+* Tim Thompson (Cornelis Networks)
 
 #### Presentations
 * Slides from presentations will be shared after the event
