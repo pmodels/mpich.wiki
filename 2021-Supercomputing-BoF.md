@@ -16,7 +16,7 @@ MPICH is a widely used, open­ source implementation of the MPI message passing 
 * Maria Garzaran (Intel)
 * Hari Subramoni (MVAPICH2)
 * Steve Oyanagi (HPE)
-* TBD (ParTec)
+* Thomas Moschny (ParTec)
 * Tim Thompson (Cornelis Networks)
 
 #### Presentations
