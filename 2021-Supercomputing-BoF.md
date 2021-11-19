@@ -20,4 +20,7 @@ MPICH is a widely used, open­ source implementation of the MPI message passing 
 * Tim Thompson (Cornelis Networks)
 
 #### Presentations
-* Slides from presentations will be shared after the event
+* [Argonne](https://www.mpich.org/static/docs/slides/2021-sc-bof/2021-11-17-MPICH-BoF.pptx)
+* [HPE](https://www.mpich.org/static/docs/slides/2021-sc-bof/HPE.pptx)
+* [Intel](https://www.mpich.org/static/docs/slides/2021-sc-bof/Intel.pptx)
+* [ParTec](https://www.mpich.org/static/docs/slides/2021-sc-bof/ParTec.pdf)
