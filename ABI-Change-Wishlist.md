@@ -11,6 +11,6 @@
   * These constants are defined as `(MPI_Status *)1`, which causes recent compilers to generate a warning:
     > /home/glci/petsc/src/sys/utils/mpits.c:125:14: warning: ‘MPI_Testall’ accessing 20 bytes in a region of size 0 [-Wstringop-overflow=]
     >   125 |       ierr = MPI_Testall(nsends,sendreqs,&sent,MPI_STATUSES_IGNORE);CHKERRMPI(ierr);
-  * Today, if a user supplies `NULL` in the status argument, MPICH considers it an error.
+  * Today, if a user supplies `NULL` in the status argument, MPICH (correctly) considers it an error.
   * Option 1: Define to `(MPI_Status *)0` or `NULL`. MPICH no longer throws an error on `NULL`.
   * Option 2: Use address of dummy struct. `NULL` is still considered an error by MPICH.
