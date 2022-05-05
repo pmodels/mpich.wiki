@@ -1,5 +1,9 @@
 ### MPICH: A High Performance Open-Source MPI Implementation
 
+#### Date and time:
+
+May 11, 2022 12:00 PM Central
+
 #### Register:
 
 Click [here](https://exascaleproject.zoomgov.com/meeting/register/vJIsduuppjosHSWqb9g4oo6whx0QbGeQ3bY) to register.  The Zoom link will be provided to you upon registration.
