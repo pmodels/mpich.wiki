@@ -12,11 +12,11 @@ Click [here](https://exascaleproject.zoomgov.com/meeting/register/vJIsduuppjosHS
 
 MPICH is a widely used, open­-source implementation of the MPI message passing standard. It has been ported to many platforms and used by several vendors and research groups as the basis for their own MPI implementations. This BoF session will provide a forum for users of MPICH as well as developers of MPI implementations derived from MPICH to discuss experiences and issues in using and porting MPICH. Future plans for MPICH will be discussed. Representatives from MPICH­-derived implementations will provide brief updates on the status of their efforts. MPICH developers will also be present for an open forum discussion.
 
-#### Speakers (subject to change): 
+#### Agenda (subject to change): 
 
-* Ken Raffenetti (ANL)
-* Yanfei Guo (ANL)
-* Hui Zhou (ANL)
-* Gengbin Zheng (Intel)
-* Hari Subramoni (MVAPICH)
-* Chen Wang (UIUC)
+* 12:00-12:05: Intro - Ken Raffenetti (ANL)
+* 12:05-12:35: MPICH Update - Yanfei Guo & Hui Zhou (ANL)
+* 12:35-12:50: Intel Update - Gengbin Zheng (Intel)
+* 12:50-13:05: MVAPICH2 Update - Hari Subramoni (OSU)
+* 13:05-13:20: [Pilgrim](https://github.com/pmodels/pilgrim) Update - Chen Wang (UIUC)
+* 13:20-13:30: Q&A
