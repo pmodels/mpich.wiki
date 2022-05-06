@@ -14,9 +14,10 @@ MPICH is a widely used, open­-source implementation of the MPI message passing 
 
 #### Agenda (subject to change): 
 
-* 12:00-12:05: Intro - Ken Raffenetti (ANL)
-* 12:05-12:35: MPICH Update - Yanfei Guo & Hui Zhou (ANL)
-* 12:35-12:50: Intel Update - Gengbin Zheng (Intel)
-* 12:50-13:05: MVAPICH2 Update - Hari Subramoni (OSU)
-* 13:05-13:20: [Pilgrim](https://github.com/pmodels/pilgrim) Update - Chen Wang (UIUC)
-* 13:20-13:30: Q&A
+* [5 mins] Intro - Ken Raffenetti ANL
+* [30 mins] - Yanfei Guo & Hui Zhou (ANL)
+* [12 mins] Intel Update - Gengbin Zheng (Intel)
+* [12 mins] MVAPICH2 Update - Hari Subramoni (OSU)
+* [12 mins] HPE Update - Krishna Kandalla (HPE)
+* [12 mins] [Pilgrim](https://github.com/pmodels/pilgrim) Update - Chen Wang (UIUC)
+* Q&A
