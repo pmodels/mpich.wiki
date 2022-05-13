@@ -2,8 +2,8 @@ This page describes how to build and use MPICH on the 'Summit' machine at Oak Ri
 
 # Prerequisite
 
-* MPICH 4.0
-* UCX 1.11.0
+* [MPICH 4.0.2](https://www.mpich.org/static/downloads/4.0.2/mpich-4.0.2.tar.gz)
+* [UCX 1.11.0 release](https://github.com/openucx/ucx/releases/download/v1.11.0/ucx-1.11.0.tar.gz)
 
 Note: MPICH embedded UCX, UCX v1.12.0 and v1.12.1 are currently broken with gdrcopy build on Summit.
 
@@ -15,7 +15,7 @@ MPICH needs the following tools (and their default version on Summit as of 05/13
 
 # Build CUDA-enabled UCX
 
-MPICH by default uses the system default ucx which is not CUDA-aware. It is recommended to install your own UCX library. [UCX 1.11.0 release](https://github.com/openucx/ucx/releases/download/v1.11.0/ucx-1.11.0.tar.gz) has been tested with MPICH/main branch (commit 44fa0430f9ab).
+MPICH by default uses the system default UCX which is not CUDA-aware. It is recommended to install your own UCX library.
 
 ```sh
 module load gcc cuda gdrcopy
