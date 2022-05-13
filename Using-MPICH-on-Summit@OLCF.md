@@ -60,8 +60,8 @@ The important details are `cuda` presents in `UCT modules` and `UCM modules`, `g
 ## Build CUDA-enabled MPICH with jsrun
 ```sh
 module load gcc spectrum-mpi cuda
-./configure --with-device=ch4:ucx --with-ucx=$ucxdir --with-pm=none --with-pmix=$MPI_ROOT --with-cuda=$CUDA_DIR \
-  --with-hwloc=embedded CFLAGS=-std=gnu11
+./configure --with-device=ch4:ucx --with-ucx=$ucxdir --with-pm=none --with-pmix=$MPI_ROOT \
+  --with-cuda=$CUDA_DIR --with-hwloc=embedded CFLAGS=-std=gnu11
 make -j 8
 make install
 
@@ -71,7 +71,8 @@ make install
 ## Build CUDA-enabled MPICH with hydra
 ```sh
 module load gcc cuda
-./configure --with-device=ch4:ucx --with-ucx=$ucxdir --with-cuda=$CUDA_DIR --with-hwloc=embedded CFLAGS=-std=gnu11
+./configure --with-device=ch4:ucx --with-ucx=$ucxdir --with-cuda=$CUDA_DIR \
+  --with-hwloc=embedded CFLAGS=-std=gnu11
 make -j 8
 make install
 
