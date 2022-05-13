@@ -15,19 +15,26 @@ GDR COPY is a fast copy library from NVIDIA, used to transfer between HOST and G
   * To verify that the gdrcopy kernel module is properly loaded on each of the compute node run: `/etc/init.d/gdrcopy {start|stop|restart}`
   * To check whether the GDR COPY module is loaded, run: `lsmod | grep gdrdr`
 
-* Building UCX  
-  `$ git clone https://github.com/openucx/ucx.git`  
-  `$ cd ucx`  
-  `$ ./contrib/configure-release --prefix=<PATH> --with-gdrcopy --with-cuda=/usr/local/cuda (or set to appropriate path)`  
-  `$ make && make install`  
-
+* Building UCX 
+```sh 
+git clone https://github.com/openucx/ucx.git
+cd ucx
+./contrib/configure-release --prefix=<PATH> --with-gdrcopy --with-cuda=/usr/local/cuda (or set to appropriate path)
+make && make install
+```
 * Building MPICH  
-  `$ git clone https://github.com/pmodels/mpich.git`  
-  `$ ./configure --prefix=<PATH> --with-device=ch4:ucx --with-ucx=<PATH to CUDA aware UCX>`  
-    * To build with Mellanox HCOLL collectives library: `--with-hcoll=<PATH to CUDA aware HCOLL>`  
+```sh
+git clone https://github.com/pmodels/mpich.git
+./configure --prefix=<PATH> --with-device=ch4:ucx --with-ucx=<PATH to CUDA aware UCX>
+# To build with Mellanox HCOLL collectives library: --with-hcoll=<PATH to CUDA aware HCOLL>
+```
 
 * Building OSU-Benchmark with CUDA  
-  `$ ./configure --prefix=<PATH> CC=<PATH to mpicc> CXX=<PATH to mpicxx> --enable-cuda=basic --with-cuda=/usr/local/cuda`  
+```sh
+./configure --prefix=<PATH> CC=<PATH to mpicc> CXX=<PATH to mpicxx> --enable-cuda=basic --with-cuda=/usr/local/cuda
+```
 
 * Example run command 
-  * `mpirun -np 2 -map-by node -host ibm-p9-012:1,ibm-p9-013:1 -env UCX_NET_DEVICES=mlx5_0:1 -env MPIR_CVAR_ENABLE_HCOLL=1 -env LD_LIBRARY_PATH=$LD_LIBRARY_PATH ./install-mpich-cuda/libexec/osu-micro-benchmarks/mpi/collective/osu_allreduce -m 4:2048`
+```sh
+mpirun -np 2 -map-by node -host ibm-p9-012:1,ibm-p9-013:1 -env UCX_NET_DEVICES=mlx5_0:1 -env MPIR_CVAR_ENABLE_HCOLL=1 -env LD_LIBRARY_PATH=$LD_LIBRARY_PATH ./install-mpich-cuda/libexec/osu-micro-benchmarks/mpi/collective/osu_allreduce -m 4:2048
+```
