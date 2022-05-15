@@ -121,11 +121,6 @@ mpiexec -np 2 -ppn 2 --launcher ssh -f <hostfile> -gpus-per-proc=1 \
     -type=MPI_INT -sendcnt=512 -recvcnt=1024 -seed=78 -testsize=4  -sendmem=device -recvmem=device
 ```
 
-# Performance Tweaks
-```
-TODO: Add notes regarding UCX_RNDV_THRESH setting
-```
-
 # Common Issues
 1. Watch out for system ucx vs mpich built-in ucx. I got some undefined symbols in ucx routines because MPICH was configured to use its own mpich but was picking up system UCX (thanks to spack setting LD_LIBRARY_PATH)
 
