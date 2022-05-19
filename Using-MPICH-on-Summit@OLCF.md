@@ -5,7 +5,7 @@ This page describes how to build and use MPICH on the 'Summit' machine at Oak Ri
 * [MPICH 4.0.2](https://www.mpich.org/static/downloads/4.0.2/mpich-4.0.2.tar.gz)
 * [UCX 1.11.0 release](https://github.com/openucx/ucx/releases/download/v1.11.0/ucx-1.11.0.tar.gz)
 
-Note: MPICH embedded UCX, UCX v1.12.0 and v1.12.1 has a bug that causes segfault (see [https://github.com/openucx/ucx/issues/8223](https://github.com/openucx/ucx/issues/8223))
+Note: MPICH embedded UCX, UCX v1.12.x dropped the support for MLNX_OFED 4.x, therefore does not work on Summit as of 05/18/2022.
 
 MPICH needs the following tools (and their default version on Summit as of 05/13/2022) to build on Summit with GPU support.
 * gcc (gcc/8.3.1)
