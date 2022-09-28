@@ -60,7 +60,7 @@ For more srun options, please check [Crusher User Guide - Running Jobs](https://
 ## Running MPI with hydra
 ```
 module load rocm
-
+export MPIR_CVAR_CH4_OFI_ENABLE_MULTI_NIC_STRIPING=0
 mpiexec -np 2 -ppn 1 -gpus-per-proc=1 \
     -genv MPIR_CVAR_CH4_OFI_ENABLE_MULTI_NIC_STRIPING=0 \
     ./test/mpi/pt2pt/pingping \
