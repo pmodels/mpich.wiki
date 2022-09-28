@@ -2,7 +2,7 @@ This page describes how to build and use MPICH on the 'Crusher' machine at Oak R
 
 # Prerequisite
 
-* [MPICH 4.0.2](https://www.mpich.org/static/downloads/4.0.2/mpich-4.0.2.tar.gz)
+* [MPICH dev](https://github.com/pmodels/mpich)
 * Libfabric 1.15.0.0 (part of Cray PE) 
 * Cray PMI (part of Cray PE, only required if building with srun support)
 
