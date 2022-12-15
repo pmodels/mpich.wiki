@@ -22,6 +22,7 @@ MPICH is a widely used, open­ source implementation of the MPI message passing 
 #### Presentations
 * [Argonne](https://www.mpich.org/static/docs/slides/2022-sc-bof/2022-11-16-MPICH-BoF.pdf)
 * [Intel](https://www.mpich.org/static/docs/slides/2022-sc-bof/Intel.pdf)
+* [MVAPICH2](https://www.mpich.org/static/docs/slides/2022-sc-bof/MVAPICH2.pdf)
 * [ParTec](https://www.mpich.org/static/docs/slides/2022-sc-bof/ParTec.pdf)
 * [NVIDIA](https://www.mpich.org/static/docs/slides/2022-sc-bof/NVIDIA.pdf)
 * [Cornelis Networks](https://www.mpich.org/static/docs/slides/2022-sc-bof/CornelisNetworks.pdf)
