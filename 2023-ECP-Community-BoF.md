@@ -6,7 +6,7 @@ February 15th, 2023 2:00-3:30 PM Central
 
 #### Register:
 
-Click [here](https://uoregon.zoom.us/meeting/register/tJIod-qvpjIrGdNa9yHz1pM3ryQLjjVx2EuW) to register. A Zoom link will be provided after completing the registration.
+Click [here](https://uoregon.zoom.us/meeting/register/tJMlde-gqjItEte5PxaSSXa9iO275T9SRusS) to register. A Zoom link will be provided after completing the registration.
 
 #### Abstract:
 
