@@ -2,7 +2,7 @@
 
 #### Date and Time:
 
-February 15th, 2023 2:00-3:30 PM Central
+February 15th, 2023 2:00pm - 3:30pm Central
 
 #### Register:
 
