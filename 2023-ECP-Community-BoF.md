@@ -17,8 +17,8 @@ MPICH is a widely used, open­-source implementation of the MPI message passing 
 * Intro - Ken Raffenetti (ANL)
 * MPICH Update - Yanfei Guo (ANL)
 * Partner Updates (10 minutes each)
-  * MVAPICH2 Update
-  * Intel Update
-  * NVIDIA Update
-  * ParTec Update
+  * MVAPICH2
+  * Intel
+  * NVIDIA
+  * ParTec
 * Q&A
