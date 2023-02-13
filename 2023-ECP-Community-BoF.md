@@ -21,4 +21,5 @@ MPICH is a widely used, open­-source implementation of the MPI message passing 
   * Intel
   * NVIDIA
   * ParTec
+  * HPE/Cray
 * Q&A
