@@ -14,7 +14,7 @@ MPICH needs the following tools (and their default version on Crusher as of 09/2
 ## Build ROCm-enabled MPICH with Cray PMI (srun/PALS)
 ```sh
 module load rocm 
-./configure --with-device=ch4:ofi --with-libfabric=/opt/cray/libfabric/1.15.0.0 --with-pmi=pmi2 --with-pmilib=cray --with-craypmi=/opt/cray/pe/pmi/default \
+./configure --with-device=ch4:ofi --with-libfabric=/opt/cray/libfabric/1.15.0.0 --with-pmi=pmi2 --with-pmilib=oldcray --with-craypmi=/opt/cray/pe/pmi/default \
   --with-hip=$ROCM_PATH/hip 
 make -j 8
 make install
