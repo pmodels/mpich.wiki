@@ -14,6 +14,6 @@
   * Today, if a user supplies `NULL` in the status argument, MPICH (correctly) considers it an error.
   * Option 1: Define to `(MPI_Status *)0` or `NULL`. MPICH no longer throws an error on `NULL`.
   * Option 2: Use address of dummy struct. `NULL` is still considered an error by MPICH.
-* Remove `MPIR_Topo_type` named enum and just define values of `MPI_GRAPH`, `MPI_CART`, and `MPI_DIST_GRAPH`
+* Remove `MPIR_Topo_type` name from enum containing `MPI_GRAPH`, `MPI_CART`, and `MPI_DIST_GRAPH`
   * The named enum in not defined by MPI and is not used in any API signature. It is probably OK to remove it now, but we can be conservative and wait.
-  * Other named enums to remove: `MPIR_Win_flavor`, `MPIR_Win_model`, `MPIR_Combiner_enum`, `MPIR_T_verbosity_t`, `MPIR_T_bind_t`, `MPIR_T_scope_t`, `MPIR_T_pvar_class_t`
+  * Other named enums that can be unnamed: `MPIR_Win_flavor`, `MPIR_Win_model`, `MPIR_Combiner_enum`, `MPIR_T_verbosity_t`, `MPIR_T_bind_t`, `MPIR_T_scope_t`, `MPIR_T_pvar_class_t`
