@@ -18,3 +18,4 @@
   * The named enum in not defined by MPI and is not used in any API signature, internal or external. It is probably OK to remove it now, but we can be conservative and wait.
   * Other named enums that can be unnamed: `MPIR_Win_flavor`, `MPIR_Win_model`, `MPIR_Combiner_enum`, `MPIR_T_verbosity_t`, `MPIR_T_bind_t`, `MPIR_T_scope_t`, `MPIR_T_pvar_class_t`
 * Remove (or standardize) `MPI_AINT_FMT_DEC_SPEC` and `MPI_AINT_FMT_HEX_SPEC`. These are not defined by MPI and should not use `MPI_` namespace. That or we can just standardize them in the forum 😄.
+* Remove `MPIIMPL_HAVE_*` feature advertisements. These can go in `mpir_ext.h` instead.
