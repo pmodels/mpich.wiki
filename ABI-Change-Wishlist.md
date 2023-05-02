@@ -16,5 +16,4 @@
   * Option 2: Use address of dummy struct. `NULL` is still considered an error by MPICH.
 * Remove `MPIR_Topo_type` named enum and just define values of `MPI_GRAPH`, `MPI_CART`, and `MPI_DIST_GRAPH`
   * The named enum in not defined by MPI and is not used in any API signature. It is probably OK to remove it now, but we can be conservative and wait.
-* Remove `MPIR_Win_flavor` named enum. Same rationale as `MPIR_Topo_type`.
-* Remove `MPIR_Win_model` named enum. Same rationale as `MPIR_Topo_type`.
+  * Other named enums to remove: `MPIR_Win_flavor`, `MPIR_Win_model`, `MPIR_Combiner_enum`.
