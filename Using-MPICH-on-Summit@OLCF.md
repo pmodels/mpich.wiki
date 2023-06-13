@@ -8,7 +8,7 @@ This page describes how to build and use MPICH on the 'Summit' machine at Oak Ri
 Note: MPICH embedded UCX, UCX v1.12.x dropped the support for MLNX_OFED 4.x, therefore does not work on Summit as of 05/18/2022.
 
 MPICH needs the following tools (and their default version on Summit as of 05/13/2022) to build on Summit with GPU support.
-* gcc (gcc/8.3.1)
+* gcc (gcc/8.3.1) -- note: nvcc requires nothing newer than gcc-9 unless you provide the `-allow-unsupported-compiler` flag)
 * cuda (v11.0.3)
 * gdrcopy (v2.3)
 * spectrum-mpi (v10.4.0.3-20210112) optional only if building to use jsrun
