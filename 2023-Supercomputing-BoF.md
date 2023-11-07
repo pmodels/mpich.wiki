@@ -1,4 +1,4 @@
-MPICH: A High Performance Open-Source MPI Implementation
+**MPICH: A High Performance Open-Source MPI Implementation**
 
 **Time:** Wednesday, November 15th, 5:15pm - 6:45pm MST
 
