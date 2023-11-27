@@ -34,3 +34,4 @@ MPICH is a widely used, open­ source implementation of the MPI message passing 
 * [Parastation](https://www.mpich.org/static/docs/slides/2023-sc-bof/Parastation.pdf)
 * [NVIDIA](https://www.mpich.org/static/docs/slides/2023-sc-bof/NVIDIA.pdf)
 * [HPE](https://www.mpich.org/static/docs/slides/2023-sc-bof/HPE.pdf)
+* [PETSc](https://www.mpich.org/static/docs/slides/2023-sc-bof/PETSc.pdf)
