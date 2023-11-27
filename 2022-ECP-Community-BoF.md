@@ -22,7 +22,7 @@ MPICH is a widely used, open­-source implementation of the MPI message passing 
 * [12 mins] [Pilgrim](https://github.com/pmodels/pilgrim) Update - Chen Wang (UIUC)
 * Q&A
 
-#### Presentations
+**Presentations**
 * [ANL](https://www.mpich.org/static/docs/slides/2022-ecp-bof/ANL.pdf)
 * [Intel](https://www.mpich.org/static/docs/slides/2022-ecp-bof/Intel.pdf)
 * [Pilgrim](https://www.mpich.org/static/docs/slides/2022-ecp-bof/Pilgrim.pdf)
