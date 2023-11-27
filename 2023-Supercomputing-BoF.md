@@ -28,4 +28,9 @@ MPICH is a widely used, open­ source implementation of the MPI message passing 
 * Junchao Zhang (ANL, PETSc)
 
 **Slides**
-* To be posted after the event (with permission)
+* [Argonne](https://www.mpich.org/static/docs/slides/2023-sc-bof/2023-11-15-MPICH-BoF.pdf)
+* [Intel](https://www.mpich.org/static/docs/slides/2023-sc-bof/Intel.pdf)
+* [MVAPICH2](https://www.mpich.org/static/docs/slides/2023-sc-bof/MVAPICH.pdf)
+* [Parastation](https://www.mpich.org/static/docs/slides/2023-sc-bof/Parastation.pdf)
+* [NVIDIA](https://www.mpich.org/static/docs/slides/2023-sc-bof/NVIDIA.pdf)
+* [HPE](https://www.mpich.org/static/docs/slides/2023-sc-bof/HPE.pdf)
