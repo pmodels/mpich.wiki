@@ -29,4 +29,11 @@ TBD
 
 # Common Issues
 
-TBD
+* It's possible (maybe only with large counts) to trigger an unaligned memory error in the ZE code:
+```
+.../modules/yaksa/src/backend/ze/hooks/yaksuri_zei_type_hooks.c:101:30: runtime error: load of misaligned address 0xfbc50007672a3559 for type 'struct _ze_module_handle_t *', which requires 8 byte alignment
+0xfbc50007672a3559: note: pointer points here
+<memory cannot be printed>
+Segmentation fault
+```
+If you don't need GPU processing you can work around this by configuring with `--without-ze`
