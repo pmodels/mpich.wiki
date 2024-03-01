@@ -27,6 +27,12 @@ A correctly configured MPICH build should print the following message in configu
 
 On Aurora, MPICH is configured without a process manager (`--with-pm=no`).  We instead can use the `mpiexec` that is available as part of Cray's PALs package. 
 
+# Debugging
+
+* gdb:  but it's not called gdb.  it's `gdb-oneapi`
+* gdb4hpc: pretty nice parallel wrapper around gdb, though it will probably timeout if you have more than a few dozen processes
+
+
 # Common Issues
 
 * It's possible (maybe only with large counts) to trigger an unaligned memory error in the ZE code:
