@@ -25,7 +25,7 @@ A correctly configured MPICH build should print the following message in configu
 
 # Running MPI Application
 
-TBD
+On Aurora, MPICH is configured without a process manager (`--with-pm=no`).  We instead can use the `mpiexec` that is available as part of Cray's PALs package. 
 
 # Common Issues
 
