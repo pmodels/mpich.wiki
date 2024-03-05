@@ -25,7 +25,7 @@ A correctly configured MPICH build should print the following message in configu
 
 # Running MPI Application
 
-On Aurora, MPICH is configured without a process manager (`--with-pm=no`).  We instead can use the `mpiexec` that is available as part of Cray's PALs package. 
+On Aurora, MPICH is configured without a process manager (`--with-pm=no`).  We instead can use the `mpiexec` that is available as part of Cray's PALs package. Setting `PALS_PMI=pmix` in the execution environment is required for processes to properly querying the runtime for job information.
 
 # Debugging
 
