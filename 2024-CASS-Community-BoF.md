@@ -11,14 +11,11 @@ MPICH is a widely used, open-­source implementation of the MPI message passing 
 **Speakers:**
 
 **MPICH Update**
-* Yanfei Guo (ANL)
+* Yanfei Guo (ANL) [[slides](https://www.mpich.org/static/docs/slides/2024-cass-bof/2024-06-12-MPICH-BoF.pdf)]
 
 **User Presentations**
-* Jeff Hammond (NVIDIA)
-* Vitali Morozov (ANL)
-* Wei-keng Liao (Northwestern University)
-* Jiajun Huang (ANL/University of California, Riverside)
-* Junchao Zhang (ANL)
-
-**Slides**
-* Coming soon
+* Jeff Hammond (NVIDIA) [[slides](https://www.mpich.org/static/docs/slides/2024-cass-bof/hammond.pdf)]
+* Vitali Morozov (ANL) [[slides](https://www.mpich.org/static/docs/slides/2024-cass-bof/morozov.pdf)]
+* Wei-keng Liao (Northwestern University) [[slides](https://www.mpich.org/static/docs/slides/2024-cass-bof/liao.pdf)]
+* Jiajun Huang (ANL/University of California, Riverside) [[slides](https://www.mpich.org/static/docs/slides/2024-cass-bof/huang.pdf)]
+* Junchao Zhang (ANL) [[slides](https://www.mpich.org/static/docs/slides/2024-cass-bof/zhang.pdf)]
