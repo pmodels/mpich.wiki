@@ -24,4 +24,3 @@ MPICH is a widely used, open­ source implementation of the MPI message passing 
 
 **User Presentations**
 * Jeff Hammond (NVIDIA)
-* more to come...
