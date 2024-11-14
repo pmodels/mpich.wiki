@@ -21,6 +21,7 @@ MPICH is a widely used, open­ source implementation of the MPI message passing 
 * Simon Pickartz (ParTec AG)
 * Naveen Ravi (Hewlett Packard Enterprise)
 * Jim Dinan (NVIDIA)
+* Charles Shereda (Cornelis Networks)
 
 **User Presentations**
 * Jeff Hammond (NVIDIA)
