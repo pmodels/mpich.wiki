@@ -25,3 +25,9 @@ MPICH is a widely used, open­ source implementation of the MPI message passing 
 
 **User Presentations**
 * Jeff Hammond (NVIDIA)
+
+**Slides**
+* [Argonne](https://www.mpich.org/static/docs/slides/2024-sc-bof/2024-11-20-MPICH-BoF.pdf)
+* [Intel](https://www.mpich.org/static/docs/slides/2024-sc-bof/intel.pdf)
+* [HPE](https://www.mpich.org/static/docs/slides/2024-sc-bof/hpe.pdf)
+* [Jeff Hammond](https://www.mpich.org/static/docs/slides/2024-sc-bof/hammond.pdf)
