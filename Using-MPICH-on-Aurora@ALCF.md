@@ -43,3 +43,17 @@ On Aurora, MPICH is configured without a process manager (`--with-pm=no`).  We i
 Segmentation fault
 ```
 If you don't need GPU processing you can work around this by configuring with `--without-ze`
+
+# Building libfabric for use on Aurora
+
+The CXI provider is open source, but development happens in more than one repository. As of April 2025, libfabric has been successfully built and tested on Aurora using the `v1.22.x-ss` branch from the https://github.com/HewlettPackard/shs-libfabric repository. 
+
+NOTE: you must unload the system libfabric module, or else prepend your installation to LD_LIBRARY_PATH to ensure the correct library is linked
+
+```
+module unload libfabric
+git clone -b v1.22.x-ss https://github.com/HewlettPackard/shs-libfabric
+# disable verbs and efa to avoid picking up unnecessary dependencies
+./configure --enable-cxi --disable-verbs --disable-efa --prefix=<path/to/install>
+make -j16 install
+```
