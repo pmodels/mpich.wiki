@@ -54,6 +54,6 @@ NOTE: You must unload the system libfabric module or else prepend your installat
 module unload libfabric
 git clone -b v1.22.x-ss https://github.com/HewlettPackard/shs-libfabric
 # disable verbs and efa to avoid picking up unnecessary dependencies
-./configure --enable-cxi --disable-verbs --disable-efa --prefix=<path/to/install>
+./configure --enable-cxi --disable-verbs --disable-efa --with-ze --prefix=<path/to/install>
 make -j16 install
 ```
