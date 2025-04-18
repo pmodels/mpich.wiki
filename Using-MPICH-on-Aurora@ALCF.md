@@ -48,7 +48,7 @@ If you don't need GPU processing you can work around this by configuring with `-
 
 The CXI provider is open source, but development happens in more than one repository. As of April 2025, libfabric has been successfully built and tested on Aurora using the `v1.22.x-ss` branch from the https://github.com/HewlettPackard/shs-libfabric repository. 
 
-NOTE: you must unload the system libfabric module, or else prepend your installation to LD_LIBRARY_PATH to ensure the correct library is linked
+NOTE: You must unload the system libfabric module or else prepend your installation to LD_LIBRARY_PATH to ensure the correct library is linked. We have seen issues where `module unload libfabric` does not actually modify LD_LIBRARY_PATH, so care is need to ensure you link the correct library at runtime.
 
 ```
 module unload libfabric
