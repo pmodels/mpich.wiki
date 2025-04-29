@@ -8,7 +8,7 @@ As of 03/01/2024, it is best to build the MPICH git `main` branch for use on Aur
 ## Build ZE-enabled MPICH for use with the Cray PALS launcher
 ```sh
 ./autogen.sh
-./configure --prefix=/home/raffenet/proj/mpich/i --with-device=ch4:ofi --with-libfabric=/opt/cray/libfabric/1.20.1 --with-ze --with-pm=no --with-pmi=pmix --with-pmix=/usr CC=icx CXX=icpx FC=ifx
+./configure --prefix=/home/raffenet/proj/mpich/i --with-device=ch4:ofi --with-libfabric=/opt/cray/libfabric/1.22.0 --with-ze --with-pm=no --with-pmi=pmix --with-pmix=/usr CC=icx CXX=icpx FC=ifx
 make -j16 install
 ```
 
