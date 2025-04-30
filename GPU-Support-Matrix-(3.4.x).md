@@ -1,6 +1,6 @@
 This page describes which types of MPI communication are supported with device memory buffers. Note that `--enable-ch4-am-only` forces all MPI semantics to be implemented by the ch4 device (software emulation), and will work with any ch4 device configuration. The support level key is as follows:
 
-- ✅ well supported
+- ✅ supported
 - *️⃣ supported, may incur extra copies
 - ❌ not supported, may crash
 
