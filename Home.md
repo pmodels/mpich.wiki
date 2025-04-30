@@ -1,1 +1,1 @@
-Welcome to the mpich wiki!
+Welcome to the MPICH wiki!
