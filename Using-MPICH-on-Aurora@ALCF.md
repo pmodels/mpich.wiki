@@ -6,9 +6,19 @@ As of 03/01/2024, it is best to build the MPICH git `main` branch for use on Aur
 
 # Build MPICH
 ## Build ZE-enabled MPICH for use with the Cray PALS launcher
+## presumably, since you are on Aurora,  you want DAOS support as well
 ```sh
 ./autogen.sh
-./configure --prefix=/home/raffenet/proj/mpich/i --with-device=ch4:ofi --with-libfabric=/opt/cray/libfabric/1.22.0 --with-ze --enable-ze-native=pvc --with-pm=no --with-pmi=pmix --with-pmix=/usr CC=icx CXX=icpx FC=ifx
+./configure --prefix=/home/raffenet/proj/mpich/i \
+    --with-device=ch4:ofi --with-libfabric=$(pkg-config --variable=prefix) \
+    --with-ze --enable-ze-native=pvc \
+    --with-pm=no --with-pmi=pmix --with-pmix=/usr \
+    --with-file-system=ufs+lustre+daos \
+    --with-daos=/usr \
+    --with-cart=/usr \
+    --with-file-system=daos+lustre+ufs \
+    CC=icx CXX=icpx FC=ifx
+    
 make -j16 install
 ```
 
