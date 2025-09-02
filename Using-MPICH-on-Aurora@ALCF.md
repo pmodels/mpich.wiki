@@ -10,7 +10,7 @@ As of 03/01/2024, it is best to build the MPICH git `main` branch for use on Aur
 ```sh
 ./autogen.sh
 ./configure --prefix=/home/raffenet/proj/mpich/i \
-    --with-device=ch4:ofi --with-libfabric=$(pkg-config --variable=prefix) \
+    --with-device=ch4:ofi --with-libfabric=$(pkg-config libfabric --variable=prefix) \
     --with-ze --enable-ze-native=pvc \
     --with-pm=no --with-pmi=pmix --with-pmix=/usr \
     --with-file-system=ufs+lustre+daos \
