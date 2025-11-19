@@ -3,6 +3,7 @@
 - [[Using MPICH on Crusher@OLCF]]
 - [[Using MPICH on Summit@OLCF]]
 # Events
+- [[2025 Supercomputing BoF]]
 - [[2024 Supercomputing BoF]]
 - [[2024 CASS Community BoF]]
 - [[2023 Supercomputing BoF]]
