@@ -37,7 +37,9 @@ A correctly configured MPICH build should print the following message in configu
 
 On Aurora, MPICH is configured without a process manager (`--with-pm=no`).  We instead can use the `mpiexec` that is available as part of Cray's PALs package. Setting `PALS_PMI=pmix` in the execution environment is required for processes to properly query the runtime for job information. If launching processes on a single host, it is required to set `MPIR_CVAR_SINGLE_HOST_ENABLED=0` in the environment.
 
-If you use the `-ppn` flag to mpiexec, you might get `shepherd died from signal 11`.   Hui says that's because PALs can't handle a `PMIx_fence` with a non-world scope.  To work around, set `MPIR_CVAR_PMI_DISABLE_GROUP=1`.   Or, if you ask for more processes than available nodes, the launcher will assign processes in a round-robin way .
+If you use the `-ppn` flag to mpiexec, you might get `shepherd died from signal 11`.   Hui says that's because PALs can't handle a `PMIx_fence` with a non-world scope.  To work around, set `MPIR_CVAR_PMI_DISABLE_GROUP=1`.   Or, if you ask for more processes than available nodes, the launcher will assign processes in a round-robin way .  The `aurora_test` branch sets this already, so you'll only need this if building from HEAD
+
+The `PALS_PMI=pmix` variable should be set as well.  The mpich module on aurora will set this but if it's unloaded it might take it out of your environment.  If not set, your job will be unable to launch.
 
 # Debugging
 
