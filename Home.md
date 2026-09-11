@@ -1,13 +1,132 @@
-Welcome to the MPICH wiki!
 
-## Main Contents
+<div align="center">
 
-* Usage Guides on major facilites
+# MPICH
 
-* MPICH Technical Steering Committee (TSC) meeting notes
+**High-Performance Portable MPI**
 
-* MPICH BOF events
+[![Latest release](https://img.shields.io/github/v/release/pmodels/mpich?label=release&color=0b7285)](https://www.mpich.org/downloads/)
+[![Issues](https://img.shields.io/github/issues/pmodels/mpich?color=5f3dc4)](https://github.com/pmodels/mpich/issues)
+[![ACM Software System Award](https://img.shields.io/badge/ACM_Software_System_Award-2024-c92a2a)](https://www.mpich.org/2025/05/01/mpich-receives-2024-acm-software-system-award/)
 
-* Selected Documentations
+[Website](https://www.mpich.org/) &nbsp;·&nbsp;
+[Downloads](https://www.mpich.org/downloads/) &nbsp;·&nbsp;
+[Documentation](https://www.mpich.org/documentation/guides/) &nbsp;·&nbsp;
+[Mailing Lists](https://www.mpich.org/support/mailing-lists/) &nbsp;·&nbsp;
+[Issues](https://github.com/pmodels/mpich/issues) &nbsp;·&nbsp;
+[Discussions](https://github.com/pmodels/mpich/discussions)
 
+</div>
 
+---
+
+Welcome to the MPICH GitHub wiki.
+
+This wiki holds **living, developer-facing material**: usage guides for specific
+machines, Technical Steering Committee notes, BoF materials, and selected design
+documentation. For release tarballs, manpages and user guides, start at
+[mpich.org](https://www.mpich.org/).
+
+### Where should I go?
+
+| I want to… | Go to |
+| --- | --- |
+| **Install or upgrade MPICH** | [Downloads](https://www.mpich.org/downloads/) · [Guides](https://www.mpich.org/documentation/guides/) |
+| **Run MPICH on a specific machine** | [Usage Guides](#usage-guides) below |
+| **Ask a question or report a bug** | [discuss@lists.mpich.org](https://www.mpich.org/support/mailing-lists/) · [GitHub Issues](https://github.com/pmodels/mpich/issues) |
+| **Contribute code** | [Contributing](#contributing) below |
+| **Follow project direction** | [TSC Notes](#tsc-notes) · [GOVERNANCE.md](https://github.com/pmodels/mpich/blob/main/GOVERNANCE.md) |
+
+---
+
+## 🖥️ Usage Guides
+
+Getting MPICH running on major facilities.
+
+- [Using MPICH on Aurora@ALCF](https://github.com/pmodels/mpich/wiki/Using-MPICH-on-Aurora%40ALCF)
+- [Using MPICH on Crusher@OLCF](https://github.com/pmodels/mpich/wiki/Using-MPICH-on-Crusher%40OLCF)
+- [Using MPICH on Summit@OLCF](https://github.com/pmodels/mpich/wiki/Using-MPICH-on-Summit%40OLCF)
+- [GPU Support Matrix (3.4.x)](https://github.com/pmodels/mpich/wiki/GPU-Support-Matrix-(3.4.x))
+- [MPICH CH4:UCX with CUDA support (3.3.x)](https://github.com/pmodels/mpich/wiki/MPICH-CH4:UCX-with-CUDA-support-(3.3.x))
+
+## 🗒️ TSC Notes
+
+The Technical Steering Committee convenes twice a year; notes are published here.
+See [GOVERNANCE.md](https://github.com/pmodels/mpich/blob/main/GOVERNANCE.md) for
+membership and voting rules.
+
+- [TSC Meeting 2026-09-03](https://github.com/pmodels/mpich/wiki/TSC-Meeting-2026-09-03)
+
+## 📣 Events
+
+Birds-of-a-Feather sessions — slides, notes and recordings.
+
+| Year | Supercomputing | Community BoF |
+| --- | --- | --- |
+| 2026 | [SC26 BoF](https://github.com/pmodels/mpich/wiki/2026-Supercomputing-BoF) | — |
+| 2025 | [SC25 BoF](https://github.com/pmodels/mpich/wiki/2025-Supercomputing-BoF) | — |
+| 2024 | [SC24 BoF](https://github.com/pmodels/mpich/wiki/2024-Supercomputing-BoF) | [CASS 2024](https://github.com/pmodels/mpich/wiki/2024-CASS-Community-BoF) |
+| 2023 | [SC23 BoF](https://github.com/pmodels/mpich/wiki/2023-Supercomputing-BoF) | [ECP 2023](https://github.com/pmodels/mpich/wiki/2023-ECP-Community-BoF) |
+| 2022 | [SC22 BoF](https://github.com/pmodels/mpich/wiki/2022-Supercomputing-BoF) | [ECP 2022](https://github.com/pmodels/mpich/wiki/2022-ECP-Community-BoF) |
+| 2021 | [SC21 BoF](https://github.com/pmodels/mpich/wiki/2021-Supercomputing-BoF) | [ECP 2021](https://github.com/pmodels/mpich/wiki/2021-ECP-Community-BoF) |
+
+## 🔧 Developer Documentation
+
+Design notes and internal conventions for people working inside the MPICH source.
+
+- [Code Cleanup Procedure](https://github.com/pmodels/mpich/wiki/Code-Cleanup-Procedure)
+- [Collective Algorithm Selection](https://github.com/pmodels/mpich/wiki/Collective-Algorithm-Selection)
+- [General Queue (GenQ) Infrastructure](https://github.com/pmodels/mpich/wiki/General-Queue-%28GenQ%29-Infrastructure)
+- [Advanced multi-threading support in CH4](https://github.com/pmodels/mpich/wiki/Advanced-multi-threading-support-in-CH4)
+- [Required and optional features to support the ch4 ofi netmod](https://github.com/pmodels/mpich/wiki/Required-and-optional-features-to-support-the-ch4-ofi-netmod)
+- [ABI Change Wishlist](https://github.com/pmodels/mpich/wiki/ABI-Change-Wishlist)
+
+See also the [contributor documentation](https://www.mpich.org/documentation/contributor-docs/)
+and the [legacy developer docs](http://wiki.mpich.org/mpich/index.php/Developer_Documentation)
+on the older MediaWiki site.
+
+---
+
+## 🤝 Contributing
+
+| | |
+| --- | --- |
+| [**GOVERNANCE.md**](https://github.com/pmodels/mpich/blob/main/GOVERNANCE.md) | How decisions get made: the Technical Core Team, the Technical Steering Committee, voting thresholds, current membership, and the public forums — including the weekly development meeting (Thursdays, 9am US Central, announced on `devel@`). |
+| [**CODE_OF_CONDUCT.md**](https://github.com/pmodels/mpich/blob/main/CODE_OF_CONDUCT.md) | Contributor Covenant 3.0. Applies to all MPICH community spaces. Report concerns to `tsc@lists.mpich.org`. |
+| [**COPYRIGHT**](https://github.com/pmodels/mpich/blob/main/COPYRIGHT) | License terms and the copyright notice that must appear in source listings, plus the government license clause and the list of organizations that have contributed code. |
+| [**Contributor Docs**](https://www.mpich.org/documentation/contributor-docs/) | Contributors' License Agreement forms — individual, corporate (limited), and corporate (unlimited). |
+
+Pull requests and long-running design discussions happen on
+[GitHub](https://github.com/pmodels/mpich/pulls); day-to-day developer chat happens
+on `devel@lists.mpich.org` and the `#mpich-dev` Slack channel (access on request via
+`devel@`).
+
+## 💬 Getting Help
+
+All lists require a [subscription](https://www.mpich.org/support/mailing-lists/) before
+you can post, and all have public archives.
+
+| List | Use it for |
+| --- | --- |
+| [`discuss@lists.mpich.org`](https://www.mpich.org/support/mailing-lists/) | Installation and usage questions — the right place for most users |
+| [`devel@lists.mpich.org`](https://www.mpich.org/support/mailing-lists/) | Development of MPICH and its derivatives |
+| [`announce@lists.mpich.org`](https://www.mpich.org/support/mailing-lists/) | Release announcements only, roughly one message every 1–2 months |
+
+Reproducible bugs are best filed as [GitHub Issues](https://github.com/pmodels/mpich/issues).
+
+## 🔗 Elsewhere
+
+- [mpich.org](https://www.mpich.org/) — project home: news, publications, collaborators
+- [Downloads](https://www.mpich.org/downloads/) — release tarballs and release notes
+- [wiki.mpich.org](https://wiki.mpich.org/) — the legacy MediaWiki, still the home of the
+  [FAQ](http://wiki.mpich.org/mpich/index.php/Frequently_Asked_Questions) and the
+  [Hydra process manager guide](http://wiki.mpich.org/mpich/index.php/Using_the_Hydra_Process_Manager)
+- [MPI Forum](https://www.mpi-forum.org/) — the MPI standard itself
+
+---
+
+<div align="center">
+<sub>MPICH is developed at Argonne National Laboratory with contributions from
+partners worldwide. See <a href="https://github.com/pmodels/mpich/blob/main/COPYRIGHT">COPYRIGHT</a>
+for full attribution.</sub>
+</div>
