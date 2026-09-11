@@ -3,6 +3,7 @@
 - [[Using MPICH on Crusher@OLCF]]
 - [[Using MPICH on Summit@OLCF]]
 # TSC Notes
+- [[TSC Meeting 2026-09-03]]
 # Events
 - [[2026 Supercomputing BoF]]
 - [[2025 Supercomputing BoF]]
