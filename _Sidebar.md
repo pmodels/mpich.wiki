@@ -2,6 +2,7 @@
 - [[Using MPICH on Aurora@ALCF]]
 - [[Using MPICH on Crusher@OLCF]]
 - [[Using MPICH on Summit@OLCF]]
+# TSC Notes
 # Events
 - [[2026 Supercomputing BoF]]
 - [[2025 Supercomputing BoF]]
