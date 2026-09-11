@@ -47,6 +47,11 @@ Getting MPICH running on major facilities.
 - [GPU Support Matrix (3.4.x)](https://github.com/pmodels/mpich/wiki/GPU-Support-Matrix-(3.4.x))
 - [MPICH CH4:UCX with CUDA support (3.3.x)](https://github.com/pmodels/mpich/wiki/MPICH-CH4:UCX-with-CUDA-support-(3.3.x))
 
+## Weekly MPICH Development Meeting
+
+MPICH development meetings are open to the public and held virtually every Thursday at 9:00 a.m. US Central Time. Agendas and the meeting link are announced one day ahead on the developer mailing list — [subscribe to `devel@lists.mpich.org`](https://mailman.cels.anl.gov/mailman3/lists/devel.lists.mpich.org) to receive them.
+
+
 ## 🗒️ TSC Notes
 
 The Technical Steering Committee convenes twice a year; notes are published here.
