@@ -44,8 +44,7 @@ Getting MPICH running on major facilities.
 - [Using MPICH on Aurora@ALCF](https://github.com/pmodels/mpich/wiki/Using-MPICH-on-Aurora%40ALCF)
 - [Using MPICH on Crusher@OLCF](https://github.com/pmodels/mpich/wiki/Using-MPICH-on-Crusher%40OLCF)
 - [Using MPICH on Summit@OLCF](https://github.com/pmodels/mpich/wiki/Using-MPICH-on-Summit%40OLCF)
-- [GPU Support Matrix (3.4.x)](https://github.com/pmodels/mpich/wiki/GPU-Support-Matrix-(3.4.x))
-- [MPICH CH4:UCX with CUDA support (3.3.x)](https://github.com/pmodels/mpich/wiki/MPICH-CH4:UCX-with-CUDA-support-(3.3.x))
+
 
 ## 📅 Weekly MPICH Development Meeting
 
