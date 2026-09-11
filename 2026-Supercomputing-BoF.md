@@ -1,6 +1,6 @@
 **MPICH: A High Performance Open-Source MPI Implementation**
 
-Proposal submitted. Time and location to be determined.
+Wed. 11/18/2026 5:15-6:45pm
 
 **Abstract:**
 
