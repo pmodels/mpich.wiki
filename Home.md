@@ -1,9 +1,7 @@
 
 <div align="center">
 
-# MPICH
-
-**High-Performance Portable MPI**
+# MPICH Project Wiki
 
 [![Latest release](https://img.shields.io/github/v/release/pmodels/mpich?label=release&color=0b7285)](https://www.mpich.org/downloads/)
 [![Issues](https://img.shields.io/github/issues/pmodels/mpich?color=5f3dc4)](https://github.com/pmodels/mpich/issues)
