@@ -19,3 +19,5 @@
 - [[Code Cleanup Procedure]]
 - [[Collective Algorithm Selection]]
 - [[General Queue (GenQ) Infrastructure]]
+# Miscellaneous
+- [[MPICH presentation to join HPSF]]
