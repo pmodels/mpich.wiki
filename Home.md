@@ -53,6 +53,14 @@ For example, in 2026, the current release series is 5.0.x, maintained in the 5.0
 
 The first GA (General Availability) release is typically scheduled for January. Multiple point releases are made throughout the year as critical fixes and other important changes accumulate. Alpha releases may also be provided from the main branch when major new features are under development.
 
+## 🌿 Active Branches
+
+| Branch | Purpose | Branch Manager |
+| --- | --- | --- |
+| [`main`](https://github.com/pmodels/mpich/tree/main) | Default development branch | — |
+| [`5.0.x`](https://github.com/pmodels/mpich/tree/5.0.x) | 5.0 series stable releases | Sonja Happ ([@sonjahapp](https://github.com/sonjahapp)) |
+| [`aurora_test`](https://github.com/pmodels/mpich/tree/aurora_test) | ALCF Aurora deployment branch | Colleen Bertoni ([@colleenb](https://github.com/colleenb)) |
+
 ## 📅 Weekly MPICH Development Meeting
 
 MPICH development meetings are open to the public and held virtually every Thursday at 9:00 a.m. US Central Time. Agendas and the meeting link are announced one day ahead on the developer mailing list — [subscribe to `devel@lists.mpich.org`](https://mailman.cels.anl.gov/mailman3/lists/devel.lists.mpich.org) to receive them.
