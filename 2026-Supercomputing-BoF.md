@@ -22,7 +22,7 @@ MPICH is one of the most widely used open-source implementations of the MPI stan
 * Mike Wilkins (`libcncoll`, Cornelis Networks)
 
 ** Open Panel
-* MPICH pivoting to open community
+* Strengthening MPICH community engagement
 * Interoperable and composable MPI
 * AI transforming MPI - development, troubleshoot, interface
 * Application/System runtime gap
