@@ -57,7 +57,7 @@ The first GA (General Availability) release is typically scheduled for January. 
 
 | Branch | Purpose | Branch Manager |
 | --- | --- | --- |
-| [`main`](https://github.com/pmodels/mpich/tree/main) | Default development branch | — |
+| [`main`](https://github.com/pmodels/mpich/tree/main) | Default development branch | Hui Zhou ([@hzhou](https://github.com/hzhou)) |
 | [`5.1.x`](https://github.com/pmodels/mpich/tree/5.1.x) | 5.1 series stable releases | Ken Raffenetti ([@raffenet](https://github.com/raffenet)) |
 | [`5.0.x`](https://github.com/pmodels/mpich/tree/5.0.x) | 5.0 series stable releases | Sonja Happ ([@sonjahapp](https://github.com/sonjahapp)) |
 | [`aurora_test`](https://github.com/pmodels/mpich/tree/aurora_test) | ALCF Aurora deployment branch | Colleen Bertoni ([@colleeneb](https://github.com/colleeneb)) |
