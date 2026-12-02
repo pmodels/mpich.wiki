@@ -28,4 +28,4 @@ MPICH is one of the most widely used open-source implementations of the MPI stan
 * Application/System runtime gap
 
 **Slides**
-[MPICH-BoF-SC26-combined.pdf](https://github.com/user-attachments/files/35768651/MPICH-BoF-SC26-combined.pdf)
+* [MPICH-BoF-SC26-combined.pdf](https://github.com/user-attachments/files/35768651/MPICH-BoF-SC26-combined.pdf)
