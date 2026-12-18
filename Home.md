@@ -106,6 +106,42 @@ on the older MediaWiki site.
 ---
 
 ## 🤝 Contributing
+### Contribution to MPICH
+
+Contributions to MPICH are welcome. There are two ways to contribute a change.
+
+#### Pull requests
+
+You are welcome to contribute directly by opening a
+[pull request](https://github.com/pmodels/mpich/pulls). We need a
+[contribution agreement](https://www.mpich.org/documentation/contributor-docs/)
+in place before we can accept your code. See
+[CONTRIBUTING](https://github.com/pmodels/mpich/blob/main/CONTRIBUTING) for the
+steps.
+
+#### Issue as PR (under consideration)
+
+As more code is written with the help of AI, a clear description of a problem is
+often worth as much as the patch that fixes it. For simple fixes, we are
+considering an "Issue as PR" model, where your issue is the contribution:
+
+1. **You report the issue.** [Open an issue](https://github.com/pmodels/mpich/issues/new/choose)
+   with a reproducer and enough detail to act on: the MPICH version and
+   configuration, what you expected, and what happened. If you know the cause or
+   how to fix it, describe that too.
+2. **We produce the fix.** A maintainer points their AI tools at your issue to
+   write the final code, then reviews, tests and merges it like any other change.
+3. **You get the credit.** We thank you in the commit message of the fix and add
+   your GitHub user ID to the
+   [CONTRIBUTORS](https://github.com/pmodels/mpich/blob/main/CONTRIBUTORS) file,
+   which lists everyone who contributes to MPICH, not only those who contribute
+   code. If you prefer to be listed by name, tell us in the issue.
+
+You don't need to write or submit any code for this. Larger changes, such as new
+features or design changes, are better discussed first in an issue, on
+`devel@lists.mpich.org`, or at the weekly development meeting.
+
+We welcome feedback on this model on `devel@lists.mpich.org`.
 
 | | |
 | --- | --- |
